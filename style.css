@@ -1,0 +1,5 @@
+:root{--ink:#231c18;--paper:#f7f0e1;--noren:#1f3557;--red:#b52c22}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
+.noren{display:flex;gap:4px;padding:0 8px;border-top:10px solid #6b4023;justify-content:center}.noren span{flex:1;max-width:150px;background:linear-gradient(#2a4670,var(--noren));color:var(--paper);text-align:center;font:700 clamp(22px,6vw,40px)/2.1 "Hiragino Sans",sans-serif;border-radius:0 0 6px 6px}
+main{max-width:680px;margin:0 auto;padding:30px 20px 60px}header{display:flex;gap:18px;align-items:center}header img{border-radius:19px}h1{font-size:38px;line-height:1.1;margin:0;font-stretch:condensed}header p{margin:4px 0 0}
+h2{font-size:25px;margin:44px 0 8px;line-height:1.25}h3{font-size:18px;margin:22px 0 2px}p{margin:6px 0}li{margin:8px 0}ul{padding-left:20px}a{color:var(--red)}.lead{font-size:20px;line-height:1.5;margin:20px 0}.lang{margin-top:18px}.more{margin-top:48px}
